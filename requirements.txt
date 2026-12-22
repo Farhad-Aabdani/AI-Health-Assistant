@@ -1,0 +1,11 @@
+streamlit
+faiss-cpu
+sentence-transformers
+langchain-core
+langchain-text-splitters
+pypdf
+python-dotenv
+psycopg[binary]
+openrouter
+rank-bm25
+numpy

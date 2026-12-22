@@ -1,13 +1,43 @@
 
-# Virtual environment
+# Python virtual environments
 .venv/
+venv/
+env/
 
 # Environment variables and secrets
 .env
+.env.*
+!.env.example
+.streamlit/secrets.toml
 
-# VS Code settings
-.vscode/
-
-# Python cache
+# Python cache and compiled files
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+
+# Model and machine learning caches
+.cache/
+huggingface/
+.sentence_transformers/
+
+# Temporary files
+*.tmp
+*.log
+.ipynb_checkpoints/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Private keys and certificates
+*.pem
+*.key
+
+# Test and coverage outputs
+.pytest_cache/
+.coverage
+htmlcov/
+*.rar
+*.zip
